@@ -24,3 +24,5 @@ App, website, device, video
 Cloud: floating, seems solid but kind of empty, delusion
 water: stream, fluid, shape shifting, adaptable, three different manisfestation: solid, liquid, gas
 supermarket: take what you need, selection
+
+> Video generator
