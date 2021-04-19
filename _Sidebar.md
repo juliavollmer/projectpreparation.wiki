@@ -1,1 +1,1 @@
-test
+A collection of ideas, works and research for my project.
