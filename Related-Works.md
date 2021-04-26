@@ -6,8 +6,10 @@ Aspect: how the presentation of the videos add more meaning to the work than the
 Layer Drawings - Nobuhiro Nakanishi
 ![](http://nobuhironakanishi.com/wp-content/uploads/2015/06/acac_yamamoto_04.jpg)
 
-### database
+### database, intimate feeling
 [Default Filename TV](https://default-filename-tv.neocities.org/) - Everest Pipkin
+![](https://cdn.vox-cdn.com/thumbor/SLOKGwWpcUhQCUM_GQnNEkutC5I=/0x0:2208x1152/920x613/filters:focal(928x400:1280x752):format(webp)/cdn.vox-cdn.com/uploads/chorus_image/image/63315408/Screen_Shot_2019_03_28_at_11.02.31_AM.0.png)
 
+### "information in constant flux"
 perpetual browser_r_2 - Sandra Crisp
 ![](http://sandracrispart.com/wp-content/uploads/2019/04/perpetual_browse_r_2-15-1024x576.jpg)
