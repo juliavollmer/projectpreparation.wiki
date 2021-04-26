@@ -16,6 +16,6 @@ perpetual browser_r_2 - Sandra Crisp
 
 # Black Box
 In a **black box system** you can observe the input and output but the inner workings are inaccesable.
-[Possible reasons for black box in engineering](https://techgenix.com/black-box-technology/): 
+[Possible reasons for black box](https://techgenix.com/black-box-technology/): 
 * accidental
 * complexity
