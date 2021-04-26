@@ -3,7 +3,7 @@ A list of works in relation to my initial ideas:
 Aspect: how the presentation of the videos add more meaning to the work than the videos itself.
 
 ### Display, no duration, cloud
-Layer Drawings - Nobuhiro Nakanishi (2015)
+Layer Drawings - Nobuhiro Nakanishi (2005)
 ![](http://nobuhironakanishi.com/wp-content/uploads/2015/06/acac_yamamoto_04.jpg)
 
 ### database, intimate feeling
