@@ -13,3 +13,9 @@ Layer Drawings - Nobuhiro Nakanishi
 ### "information in constant flux"
 perpetual browser_r_2 - Sandra Crisp
 ![](http://sandracrispart.com/wp-content/uploads/2019/04/perpetual_browse_r_2-15-1024x576.jpg)
+
+# Black Box
+In a **black box system** you can observe the input and output but the inner workings are inaccesable.
+[Possible reasons for black box in engineering](https://techgenix.com/black-box-technology/): 
+* accidental
+* complexity
