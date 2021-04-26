@@ -3,15 +3,15 @@ A list of works in relation to my initial ideas:
 Aspect: how the presentation of the videos add more meaning to the work than the videos itself.
 
 ### Display, no duration, cloud
-Layer Drawings - Nobuhiro Nakanishi
+Layer Drawings - Nobuhiro Nakanishi (2015)
 ![](http://nobuhironakanishi.com/wp-content/uploads/2015/06/acac_yamamoto_04.jpg)
 
 ### database, intimate feeling
-[Default Filename TV](https://default-filename-tv.neocities.org/) - Everest Pipkin
+[Default Filename TV](https://default-filename-tv.neocities.org/) - Everest Pipkin (2019)
 ![](https://cdn.vox-cdn.com/thumbor/SLOKGwWpcUhQCUM_GQnNEkutC5I=/0x0:2208x1152/920x613/filters:focal(928x400:1280x752):format(webp)/cdn.vox-cdn.com/uploads/chorus_image/image/63315408/Screen_Shot_2019_03_28_at_11.02.31_AM.0.png)
 
 ### "information in constant flux"
-perpetual browser_r_2 - Sandra Crisp
+perpetual browser_r_2 - Sandra Crisp (2019)
 ![](http://sandracrispart.com/wp-content/uploads/2019/04/perpetual_browse_r_2-15-1024x576.jpg)
 
 # Black Box
@@ -20,3 +20,8 @@ In a **black box system** you can observe the input and output but the inner wor
 * accidental
 * complexity
 Black box describes also directly the human-machine relation. When a human can not figure out how the machine is coming to this result, the machine is a black box system. The technology has to be understood by the human mind.
+
+### complexity
+[anatomy of AI](https://anatomyof.ai/)- Kate Crawford and Vladan Joler (2018)
+![](https://ars.electronica.art/outofthebox/files/2019/08/anatomyAI-1.jpg)
+
