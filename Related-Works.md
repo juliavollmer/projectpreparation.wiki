@@ -25,3 +25,5 @@ Black box describes also directly the human-machine relation. When a human can n
 [anatomy of AI](https://anatomyof.ai/)- Kate Crawford and Vladan Joler (2018)
 ![](https://ars.electronica.art/outofthebox/files/2019/08/anatomyAI-1.jpg)
 
+[Nooscope](http://www.nooscope.ai/) - Vladan Joler and Matteo Pasquinelli (2020)
+![](https://kim.hfg-karlsruhe.de/wp-content/uploads/2020/05/nooscope-snapshot.png)
