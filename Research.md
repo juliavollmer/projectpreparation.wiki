@@ -8,4 +8,7 @@ AI
 Design + Essay talking about the different elements and their impact within an Amazon Echo device.
 
 [AI Now Institute](https://ainowinstitute.org/)
-Different articles about the social impact of AI.
+Research about the social impact of AI.
+
+[Share Lab](https://labs.rs/en/)
+Articles about Data, Infrastructures, Algorithms around technology/AI.
