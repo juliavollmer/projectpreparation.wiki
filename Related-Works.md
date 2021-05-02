@@ -27,3 +27,7 @@ Black box describes also directly the human-machine relation. When a human can n
 
 [Nooscope](http://www.nooscope.ai/) - Vladan Joler and Matteo Pasquinelli (2020)
 ![](https://kim.hfg-karlsruhe.de/wp-content/uploads/2020/05/nooscope-snapshot.png)
+
+## AI Generator
+https://artsexperiments.withgoogle.com/let-me-dream-again/ 
+![](https://artsexperiments.withgoogle.com/let-me-dream-again/assets/video_low/dream/1.mp4)
