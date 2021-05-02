@@ -6,3 +6,6 @@ Draw for AI: https://quickdraw.withgoogle.com/
 Creepy AI Video Generator
 https://www.synthesia.io/ 
 ![](https://assets-global.website-files.com/5ec3eabd13550c7824ab59d7/60140bf0de69c81389eb7484_multilingo-synthesia%20(1).png)
+
+AI Generator
+https://www.scroobly.com/
