@@ -5,3 +5,7 @@ In a black box system you can observe the input and output but the inner working
 
 AI
 [Anatomy of AI](anatomyof.ai)
+Design + Essay talking about the different elements and their impact within an Amazon Echo device.
+
+[AI Now Institute](https://ainowinstitute.org/)
+Different articles about the social impact of AI.
