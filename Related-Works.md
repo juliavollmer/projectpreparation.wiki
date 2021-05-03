@@ -1,4 +1,8 @@
-A list of works in relation to my initial ideas:
+A list of works in relation to my initial ideas (new on top):
+
+###"eternal scream", creating narrative out of the plurality of movies
+[48 War Movies](https://www.youtube.com/watch?v=aenCcF3x-fE)- Christian Marclay
+![](https://i.ytimg.com/vi/LrX0KM_UmDo/maxresdefault.jpg)
 
 Aspect: how the presentation of the videos add more meaning to the work than the videos itself.
 
