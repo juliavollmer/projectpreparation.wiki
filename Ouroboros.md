@@ -8,6 +8,7 @@
 reCAPTCHA
 
 ![](https://www.google.com/recaptcha/about/images/timeline-reCAPTCHA-v2@2x.jpg)
+
 By proving you are human you are at the same time training the machine learning technologies to become more human-like.
 
 Human as a pure component of the bigger idea.
