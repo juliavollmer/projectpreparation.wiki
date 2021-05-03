@@ -1,5 +1,8 @@
 A list of works in relation to my initial ideas (new on top):
 ### work of Ei Wada
+![](https://images.squarespace-cdn.com/content/v1/56f4abb9e707eb33bf4e9fef/1464079014970-XMHKVGCMX88VFFAX7U0K/ke17ZwdGBToddI8pDm48kBHj0GUexGffz9nUrc11Kh57gQa3H78H3Y0txjaiv_0fgkxBWjjRb1N_UxbACPPq6hhC5MerhNR9r2hvFzptSmHimgSU99kJHwQCGQVs58Pm8eSOYnNd9sCB8xjAo8q6BkD6Ec8Uq9YczfrzwR7e2MiXug9_V4gUxSB-zNc5vM1NUmty--We3Kx7RRUCyvPGsg/image-asset.jpeg)
+
+![](http://www.spoon-tamago.com/wp-content/uploads/2014/03/tape-Ei-Wada-3.jpg)
 
 ### "eternal scream", creating narrative out of the plurality of movies
 [48 War Movies](https://www.youtube.com/watch?v=aenCcF3x-fE)- Christian Marclay
