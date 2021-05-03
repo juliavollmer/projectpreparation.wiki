@@ -1,4 +1,5 @@
 Just cool stuff I found while researching, but they are not really related.
+Fun stuff to explore: https://experiments.withgoogle.com/experiments
 
 Draw for AI: https://quickdraw.withgoogle.com/ 
 ![](https://github.com/juliavollmer/projectpreparation/blob/main/aiguess.png)
