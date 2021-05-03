@@ -8,6 +8,9 @@ A list of works in relation to my initial ideas (new on top):
 [48 War Movies](https://www.youtube.com/watch?v=aenCcF3x-fE)- Christian Marclay
 ![](https://i.ytimg.com/vi/LrX0KM_UmDo/maxresdefault.jpg)
 
+### Ai video generator
+[Let Me Dream Again](https://artsexperiments.withgoogle.com/let-me-dream-again/) - Anna Ridler
+![](https://storage.googleapis.com/gweb-experiments.appspot.com/9993-Let%20Me%20Dream%20research%20169.png)
 Aspect: how the presentation of the videos add more meaning to the work than the videos itself.
 
 ### Display, no duration, cloud
