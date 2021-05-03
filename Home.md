@@ -6,3 +6,4 @@ This week's update (03 May 21):
 
 What I want to do:
 - actually do something
+- change/rethink blog/wiki
