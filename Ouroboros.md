@@ -7,4 +7,10 @@
 reCAPTCHA
 ![](https://www.google.com/recaptcha/about/images/timeline-reCAPTCHA-v2@2x.jpg)
 By proving you are human you are at the same time training the machine learning technologies to become more human-like.
-Also see Anatomy of AI
+
+Human as a pure component of the bigger idea.
+![](https://github.com/juliavollmer/projectpreparation/blob/main/muehldorff2019.jpg)
+
+Also see Anatomy of AI: By using the Amazon Echo Device you are also providing it with your data and feedback to further train the AI.
+
+This aspect of machine learning seems to be an endless circle.
